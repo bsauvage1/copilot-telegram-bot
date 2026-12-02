@@ -161,7 +161,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "mcp", extras = ["cli"], specifier = ">=1.26.0" },
-    { name = "microsoft-copilot-sdk", specifier = "==2.0.2" },
+    { name = "microsoft-copilot-sdk", specifier = "==2.0.4" },
     { name = "pydantic", specifier = ">=2.0" },
     { name = "python-dotenv", specifier = ">=1.0.0" },
     { name = "python-telegram-bot", specifier = ">=20.0" },
@@ -362,7 +362,7 @@ wheels = [
 
 [[package]]
 name = "microsoft-copilot-sdk"
-version = "2.0.2"
+version = "2.0.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "httpx" },
@@ -370,7 +370,7 @@ dependencies = [
     { name = "python-dateutil" },
 ]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/68/d3/1fd6cc444af29fdf659e3b479aa6dc404c7c66d0aa3df66a5bdfdee2f08b/microsoft_copilot_sdk-2.0.2-py3-none-any.whl", hash = "sha256:aa02e039e07d056a25e20b1fd342a295645dd1d004048774676d1bfa2ac4e5eb", size = 1264146, upload-time = "2026-11-24T13:15:48.684Z" },
+    { url = "https://files.pythonhosted.org/packages/cf/38/ca9acee4fbe47fcf355a472d485c1787bf966737478761fd9bdfc790ea7c/microsoft_copilot_sdk-2.0.4-py3-none-any.whl", hash = "sha256:935e5b064810a9b1b79686bf1c124badc47013e1550663d90d1f66f916391afb", size = 1304160, upload-time = "2026-11-27T13:16:40.394Z" },
 ]
 
 [[package]]
